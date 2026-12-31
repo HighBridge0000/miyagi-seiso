@@ -659,6 +659,33 @@ footer{padding:56px 0 26px}
   .reveal,.flow-list li{opacity:1;transform:none}
   .marquee-track{animation:none}
 }
+
+/* 画面収まり調整 (2026-12-31): セクションを1画面に収める */
+section{padding:clamp(52px,6.5vw,88px) 0}
+.sec-head{margin-bottom:clamp(26px,3.6vw,40px)}
+.ba{aspect-ratio:21/9;max-height:calc(100vh - 300px)}
+.ba-block{margin-top:clamp(36px,5vw,60px)}
+@media (max-width:640px){.ba{aspect-ratio:4/3}}
+@media (min-width:901px){
+  #area .sec-head{margin-bottom:10px}
+  #area .sec-head h2{margin-top:8px}
+  #area .sec-head+p{margin:0 0 14px!important}
+  .area-box{gap:clamp(24px,4vw,56px)}
+  .count{font-size:clamp(5rem,10vw,8rem)}
+  #area,#company{padding:56px 0}
+  .tohoku{max-height:max(300px,calc(100vh - 380px))}
+  .area-map{gap:clamp(20px,3vw,40px)}
+  .area-map .prefs{gap:8px}
+  .area-map .prefs li{padding:11px 18px}
+  .area-map .map-note{margin-top:-4px}
+  #company .sec-head{margin-bottom:18px}
+  .profile div{padding:11px 4px;gap:14px}
+  .profile dd{line-height:1.7}
+  .access h3{font-size:1.15rem}
+  .access p{margin:4px 0 10px;font-size:.88rem}
+  .map{aspect-ratio:auto;height:max(200px,calc(100vh - 480px))}
+  .company-box{align-items:start}
+}
 </style>
 </head>
 <body>
