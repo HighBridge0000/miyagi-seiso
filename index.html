@@ -686,6 +686,25 @@ section{padding:clamp(52px,6.5vw,88px) 0}
   .map{aspect-ratio:auto;height:max(200px,calc(100vh - 480px))}
   .company-box{align-items:start}
 }
+
+/* 特徴セクション収まり調整 (2026-12-31) */
+@media (min-width:901px){
+  #feature{padding:clamp(44px,5vw,60px) 0}
+  #feature .about{gap:clamp(24px,4vw,56px);margin-bottom:clamp(24px,3.4vw,40px);align-items:center}
+  #feature .sec-head h2{font-size:clamp(1.5rem,2.8vw,2.1rem);margin-top:8px}
+  #feature .catch{margin-top:14px!important;font-size:clamp(.95rem,1.5vw,1.1rem);line-height:1.8}
+  #feature .about-text p{font-size:.92rem;line-height:1.9}
+  #feature .about-text p+p{margin-top:.7em}
+  #feature .strength-box{grid-template-columns:clamp(180px,19vw,240px) 1fr;gap:clamp(24px,4vw,56px)}
+  #feature .points{gap:14px}
+  #feature .point{padding:18px 22px}
+  #feature .point .no{font-size:1.8rem}
+  #feature .point h3{margin:6px 0 4px;font-size:1rem}
+  #feature .point p{font-size:.86rem;line-height:1.7}
+  #feature .pico{width:60px;height:60px;border-radius:18px}
+  #feature .pico svg{width:34px;height:34px}
+  #feature .pico svg.tm{height:42px}
+}
 </style>
 </head>
 <body>
